@@ -64,7 +64,7 @@ or `apt-get install python3.6-dev`.
     ```
   Consult the `llvmlite`'s [installation guide](http://llvmlite.pydata.org/en/latest/admin-guide/install.html) for additional information.
 
-* On OS-X, if you are getting error `fatal error: 'sys/mman.h' file not found` or similat, then it can be fixed by installing the Xcode Command Line Tools:
+* On OS-X, if you are getting error `fatal error: 'sys/mman.h' file not found` or similar, then it can be fixed by installing the Xcode Command Line Tools:
     ```bash
     $ xcode-select --install
     ```
